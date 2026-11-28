@@ -1,4 +1,3 @@
-
 from A_init_heavy import *
 
 speed(300)
